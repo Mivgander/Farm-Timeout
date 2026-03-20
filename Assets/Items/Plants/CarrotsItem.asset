@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55ed6bfbe3762bf4bbd682a1a523c996, type: 3}
+  m_Name: CarrotsItem
+  m_EditorClassIdentifier: Assembly-CSharp::PlantItem
+  itemName: Carrots
+  itemPreview: {fileID: 21300000, guid: c267f1e48fbaea2448797166fc085fc9, type: 3}
+  type: 0
+  harvestClip: {fileID: 8300000, guid: 55c581df91737b54dbfeb79a77ccc2e7, type: 3}
